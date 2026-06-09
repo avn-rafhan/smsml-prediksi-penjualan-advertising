@@ -3,6 +3,12 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# MLflow
+mlflow.db
+
+# Artifact
+mlartifacts/
+
 # Distribution / packaging
 build/
 dist/
@@ -43,11 +49,7 @@ datasets/
 *.ckpt
 *.onnx
 *.log
-*.csv
 *.tsv
-
-# Dataset (csv)
-*.csv
 
 # System files
 .DS_Store
